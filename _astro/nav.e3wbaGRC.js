@@ -1,0 +1,1 @@
+var e=`/C:/Program Files/Git/geumrinote-preview/`.replace(/\/?$/,`/`),t=(t=``)=>e+t.replace(/^\//,``);export{t};
